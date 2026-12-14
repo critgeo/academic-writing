@@ -6,7 +6,8 @@
   "license": "AGPL-3.0-or-later",
   "scripts": {
     "build": "node build.mjs",
-    "dev": "MIN=0 node build.mjs"
+    "dev": "MIN=0 node build.mjs",
+    "notices": "node notices.mjs"
   },
   "dependencies": {
     "@codemirror/language": "^6.13.1",

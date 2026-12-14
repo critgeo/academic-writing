@@ -19,6 +19,11 @@ Built with AI assistance (vibecoded) for personal use; looking for a maintainer.
 - `fonts/` – Liberation Serif/Mono (SIL OFL), used by the built-in PDF engine
 - `reference.docx` – pandoc reference doc (made with `make-reference-docx.py`)
 
+## Install
+From the [latest release](https://github.com/critgeo/academic-writing/releases/latest), download `academic-writing-<version>.zip` and unzip it into your vault's `.obsidian/plugins/` folder, so that you get `.obsidian/plugins/academic-writing/`. Then enable **Academic Writing** under Settings → Community plugins.
+
+Use the zip: the release's loose `main.js`, `manifest.json` and `styles.css` are there for plugin installers, but PDF and Word export also need the `fonts/` folder and `reference.docx`, which only the zip contains.
+
 ## Setup
 The plugin assumes, as defaults:
 - Zotero with the [Better BibTeX](https://retorque.re/zotero-better-bibtex/) add-on, serving on its standard port 23119, with the library named "My Library"
@@ -33,6 +38,7 @@ Needs Node.js 18 or later.
     npm install
     npm run build         # -> dist/main.js (minified)
     npm run dev           # -> dist/main.js (readable, for debugging)
+    npm run notices       # -> THIRD-PARTY-NOTICES.md (licences of bundled packages)
 
 Copy `dist/main.js`, `manifest.json`, `styles.css`, `reference.docx` and `fonts/` into `.obsidian/plugins/academic-writing/`.
 
@@ -45,3 +51,4 @@ Copy `dist/main.js`, `manifest.json`, `styles.css`, `reference.docx` and `fonts/
 GNU Affero General Public License v3.0 or later. See [LICENSE](LICENSE).
 The bundled build includes [citeproc-js](https://github.com/Juris-M/citeproc-js), which is available under CPAL 1.0 or AGPL 3.0.
 The Liberation fonts in `fonts/` are under the SIL Open Font License 1.1 (see `fonts/LICENSE.txt`).
+Licences of all bundled packages are in [THIRD-PARTY-NOTICES.md](THIRD-PARTY-NOTICES.md).
